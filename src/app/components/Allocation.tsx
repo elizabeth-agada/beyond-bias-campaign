@@ -1,39 +1,33 @@
-type AllocationItem = {
-  label: string;
-  amount: string;
-  color: string;
-  detail: string;
-};
-
-const data: AllocationItem[] = [
-  { label: "Education", amount: "$6,000", color: "bg-orange-500", detail: "School fees & supplies" },
-  { label: "Housing", amount: "$5,000", color: "bg-blue-600", detail: "Safe living spaces" },
-  { label: "Health & Wellness", amount: "$4,000", color: "bg-green-800", detail: "Medical care & nutrition" }
-];
-
 export default function Allocation() {
+  const data = [
+    { title: "Education", amount: "$6,000", desc: "School fees & supplies" },
+    { title: "Housing", amount: "$5,000", desc: "Safe living spaces" },
+    { title: "Health", amount: "$4,000", desc: "Medical care & nutrition" },
+  ];
+
   return (
-    <section className="py-16 bg-slate-50 px-6">
-      <div className="max-w-5xl mx-auto">
-        <h2 className="text-center text-xl font-bold mb-10 uppercase tracking-widest text-slate-400">
-          How $15,000 Will Be Used
+    <section className="py-28 px-6 bg-gradient-to-b from-transparent to-white/60">
+      <div className="max-w-6xl mx-auto text-center">
+
+        <h2 className="text-4xl font-bold mb-14">
+          How Your Donation Creates Impact
         </h2>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-3 gap-8">
           {data.map((item, i) => (
             <div
               key={i}
-              className="bg-white border border-slate-100 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition"
+              className="bg-white rounded-3xl p-10 shadow-lg hover:shadow-2xl transition"
             >
-              <div className={`${item.color} text-white py-6 text-center font-bold text-lg`}>
-                {item.label}
-                <br />
+              <p className="text-brand-pink font-semibold mb-3">
                 {item.amount}
-              </div>
+              </p>
 
-              <div className="p-4 text-center text-sm text-slate-500 italic">
-                • {item.detail}
-              </div>
+              <h3 className="text-2xl font-bold mb-3">
+                {item.title}
+              </h3>
+
+              <p className="text-slate-500">{item.desc}</p>
             </div>
           ))}
         </div>

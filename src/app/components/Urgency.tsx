@@ -1,24 +1,42 @@
 export default function Urgency() {
   return (
-    <section className="py-16 px-6 max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-      <div>
-        <h2 className="text-3xl font-black mb-6">
-          Why This Is Urgent
-        </h2>
+    <section className="relative py-28 px-6">
+      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
 
-        <ul className="space-y-4 text-slate-600 list-disc pl-5">
-          <li>New children waiting to enroll</li>
-          <li>Housing costs due now</li>
-          <li>Medical needs can't wait</li>
-        </ul>
+        {/* TEXT */}
+        <div>
+          <p className="text-sm uppercase tracking-widest text-brand-pink font-semibold mb-4">
+            Why This Matters Now
+          </p>
 
-        <p className="mt-8 text-lg font-bold text-brand-pink">
-          Only 30 days to change real lives.
-        </p>
-      </div>
+          <h2 className="text-4xl font-bold mb-8">
+            Every Day Without Support
+            <br /> Means Lost Opportunities.
+          </h2>
 
-      <div className="aspect-video bg-slate-200 rounded-xl flex items-center justify-center text-slate-400">
-        Image Placeholder
+          <ul className="space-y-5 text-slate-600 text-lg">
+            <li>• New children waiting to enroll</li>
+            <li>• Housing costs due immediately</li>
+            <li>• Medical needs cannot wait</li>
+          </ul>
+        </div>
+
+        {/* IMAGE PANEL */}
+        <div className="">
+          <div className="">
+
+          {/* IMAGE */}
+          <img
+            src="/img/pic1.jpg"
+            alt="Children supported by Beyond Bias Foundation"
+            className="w-full h-full object-cover"
+          />
+
+
+
+        </div>
+        </div>
+
       </div>
     </section>
   );
